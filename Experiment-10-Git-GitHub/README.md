@@ -21,8 +21,3 @@ A modular Node.js, Express.js, and MongoDB REST API structured for clean Git ver
 - MongoDB running locally (or a MongoDB Atlas connection URI)
 - Git configured with a GitHub account
 - Postman (or any HTTP client) for testing endpoints
-
-## Installation
-1. Clone the repository and navigate to the project folder:
-   ```bash
-   cd Experiment-10-Git-GitHub
